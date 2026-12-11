@@ -1,6 +1,6 @@
 {
   "name": "KrizScan",
-  "description": "Professional document scanner with automatic enhancement, perspective correction, office scanner filters, watermark overlay, and PDF export.",
+  "description": "Local-first Android document scanner with live OpenCV auto-capture, 400% corner loupe, on-device ML Kit OCR & QR scanning, realistic office filters, signatures, watermarks, multi-image share-to-edit, and live <500 KB PDF compression.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
