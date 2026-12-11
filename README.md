@@ -1,14 +1,59 @@
-# KrizScan
+<p align="center">
+  <img src="assets/krizscan-icon.png" alt="KrizScan App Icon" width="120" height="120" />
+</p>
 
-**Local-First, Privacy-Focused Pro Document Scanner for Android**
+<h1 align="center">KrizScan</h1>
 
-[![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026%E2%80%9336)-00A896?style=flat-square)](https://github.com/altkriz/KrizScan)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square)](https://kotlinlang.org/)
-[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose%20(Material%203)-4285F4?style=flat-square)](https://developer.android.com/jetpack/compose)
-[![OpenCV](https://img.shields.io/badge/Engine-OpenCV%204.13%20%2B%20ML%20Kit-009688?style=flat-square)](https://opencv.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+<p align="center">
+  <strong>Local-First, Privacy-Focused Pro Document Scanner for Android</strong>
+</p>
+
+<p align="center">
+  <a href="https://altkriz.github.io/KrizScan/"><img src="https://img.shields.io/badge/Website-KrizScan%20Pages-00A896?style=flat-square" alt="Website" /></a>
+  <a href="https://altkriz.github.io/KrizScan/privacy.html"><img src="https://img.shields.io/badge/Privacy-Policy-0B5ED7?style=flat-square" alt="Privacy Policy" /></a>
+  <a href="https://github.com/altkriz/KrizScan/releases"><img src="https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026%E2%80%9336)-00A896?style=flat-square" alt="Platform" /></a>
+  <a href="https://kotlinlang.org/"><img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?style=flat-square" alt="Kotlin" /></a>
+  <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/UI-Jetpack%20Compose%20(Material%203)-4285F4?style=flat-square" alt="Jetpack Compose" /></a>
+  <a href="https://opencv.org/"><img src="https://img.shields.io/badge/Engine-OpenCV%204.13%20%2B%20ML%20Kit-009688?style=flat-square" alt="OpenCV + ML Kit" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
+</p>
+
+<p align="center">
+  <a href="https://altkriz.github.io/KrizScan/"><strong>App Website</strong></a> &nbsp;&bull;&nbsp;
+  <a href="https://altkriz.github.io/KrizScan/privacy.html"><strong>Privacy Policy</strong></a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/altkriz/KrizScan/releases"><strong>Download Latest APK</strong></a>
+</p>
 
 **KrizScan** (`com.kriztech.scan`) turns your Android phone into a fast, office-grade document scanner—**100% on-device with no cloud uploads, no accounts, and no subscriptions**. Capture crisp 300 DPI scans, extract text offline with ML Kit OCR, add handwritten signatures, stamps, or watermarks, compress PDFs under strict portal upload limits (`< 500 KB`), and organize everything locally in folders.
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/screenshots/home.jpg" alt="KrizScan Home Workspace" width="180" /><br />
+      <sub><strong>Home Workspace</strong></sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/camera.jpg" alt="KrizScan Smart Camera" width="180" /><br />
+      <sub><strong>Smart Camera &amp; Live Lock</strong></sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/files.jpg" alt="KrizScan Files Library" width="180" /><br />
+      <sub><strong>Local Files &amp; OCR Search</strong></sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/tools.jpg" alt="KrizScan Tools Hub" width="180" /><br />
+      <sub><strong>Offline Tools Hub</strong></sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/settings.jpg" alt="KrizScan Settings" width="180" /><br />
+      <sub><strong>Themes &amp; PDF Settings</strong></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -143,8 +188,10 @@ app/src/main/java/com/kriztech/scan/
 
 ---
 
-## Repository & Releases
+## Repository, Website & Releases
 
+- **App Landing Page:** [altkriz.github.io/KrizScan](https://altkriz.github.io/KrizScan/) (`index.html`)
+- **Privacy Policy (Play Store):** [altkriz.github.io/KrizScan/privacy.html](https://altkriz.github.io/KrizScan/privacy.html) (`privacy.html`)
 - **Repository:** [github.com/altkriz/KrizScan](https://github.com/altkriz/KrizScan)
 - **Developer:** [@altkriz](https://github.com/altkriz)
 

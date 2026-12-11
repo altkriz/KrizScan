@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — KrizScan</title>
+  <meta name="description" content="Official Privacy Policy for KrizScan (com.kriztech.scan), a local-first, privacy-focused Android document scanner. Learn how KrizScan processes documents 100% on-device." />
+  <meta name="theme-color" content="#00A896" />
+  <link rel="icon" type="image/png" href="assets/krizscan-icon.png" />
+  <link rel="apple-touch-icon" href="assets/krizscan-icon.png" />
+
+  <style>
+    :root {
+      --bg: #f6fafa;
+      --surface: #ffffff;
+      --surface-soft: #ecf7f5;
+      --text: #0b1f2a;
+      --text-muted: #4b6472;
+      --border: #dce9e7;
+      --primary: #00a896;
+      --primary-dark: #007d73;
+      --shadow: 0 10px 30px rgba(11, 31, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #08131a;
+        --surface: #0f1e28;
+        --surface-soft: #132934;
+        --text: #edf7f6;
+        --text-muted: #9cb6c4;
+        --border: #1d3544;
+        --primary: #14c9b4;
+        --primary-dark: #2be0ca;
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--primary-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--primary);
+    }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .back-link {
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--primary-dark);
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 44px;
+      box-shadow: var(--shadow);
+    }
+
+    .header-lockup {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-lockup img {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.3rem);
+      line-height: 1.2;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin: 24px 0 32px;
+    }
+
+    .summary-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .summary-box strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .summary-box span {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    h2 {
+      font-size: 1.28rem;
+      margin: 30px 0 12px;
+      letter-spacing: -0.015em;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 8px 0 18px 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .permission-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 22px;
+      font-size: 0.93rem;
+    }
+
+    .permission-table th,
+    .permission-table td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .permission-table th {
+      background: var(--surface-soft);
+      font-weight: 700;
+    }
+
+    .code-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84rem;
+      background: var(--surface-soft);
+      padding: 2px 7px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .contact-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-top: 14px;
+    }
+
+    .footer-note {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 680px) {
+      .doc-card {
+        padding: 26px 20px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .header-lockup {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .permission-table th,
+      .permission-table td {
+        padding: 10px 8px;
+        font-size: 0.86rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/krizscan-icon.png" alt="KrizScan Icon" />
+        <span>KrizScan</span>
+      </a>
+      <a href="index.html" class="back-link">&larr; Back to KrizScan</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-card">
+      <div class="header-lockup">
+        <img src="assets/krizscan-icon.png" alt="KrizScan App Icon" />
+        <div>
+          <h1>Privacy Policy</h1>
+          <div class="meta">
+            <strong>App:</strong> KrizScan (<span class="code-tag">com.kriztech.scan</span>) &nbsp;&bull;&nbsp;
+            <strong>Developer:</strong> KrizTech / @altkriz &nbsp;&bull;&nbsp;
+            <strong>Effective Date:</strong> December 11, 2026
+          </div>
+        </div>
+      </div>
+
+      <p>
+        KrizScan is built as a <strong>local-first, privacy-focused document scanner</strong> for Android. Protecting your personal documents, IDs, receipts, and notes is our top priority. This Privacy Policy explains clearly what data stays strictly on your device, what limited technical diagnostics may be collected, and how you remain in full control.
+      </p>
+
+      <div class="summary-grid" aria-label="Privacy Summary">
+        <div class="summary-box">
+          <strong>100% On-Device Documents</strong>
+          <span>Scanned images, PDFs, handwritten signatures, watermarks, folders, and OCR text never leave your device.</span>
+        </div>
+        <div class="summary-box">
+          <strong>No Accounts or Cloud Storage</strong>
+          <span>KrizScan requires no sign-up, login, email address, or cloud sync to use any feature.</span>
+        </div>
+        <div class="summary-box">
+          <strong>Offline OCR &amp; Vision</strong>
+          <span>OpenCV image processing and Google ML Kit OCR / QR scanning run entirely offline on your device.</span>
+        </div>
+        <div class="summary-box">
+          <strong>Non-PII Crash Diagnostics Only</strong>
+          <span>Firebase Crashlytics &amp; Analytics help fix crashes without ever accessing your files, filenames, or scan text.</span>
+        </div>
+      </div>
+
+      <h2>1. Document &amp; User Content (100% Local)</h2>
+      <p>
+        Every document you capture with the camera or import from your gallery, WhatsApp, or file manager is processed locally on your device. Specifically, KrizScan <strong>never uploads, transmits, sells, or shares</strong> any of the following:
+      </p>
+      <ul>
+        <li>Captured photos, cropped pages, enhanced images, or exported PDF / JPG files.</li>
+        <li>Text extracted via on-device Optical Character Recognition (OCR) or decoded QR / barcode contents.</li>
+        <li>Handwritten signatures, office stamps, custom watermarks, document titles, or folder names.</li>
+      </ul>
+      <p>
+        Documents leave your device only when you explicitly choose to share or export them using Android's system share sheet or save them to a folder you select.
+      </p>
+
+      <h2>2. Permissions Used by KrizScan</h2>
+      <p>KrizScan follows least-privilege Android permissions and does not request broad external storage access (<span class="code-tag">READ_EXTERNAL_STORAGE</span> or <span class="code-tag">READ_MEDIA_IMAGES</span>):</p>
+
+      <table class="permission-table">
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="code-tag">CAMERA</span></td>
+            <td>Used solely to scan documents, ID cards, books, and QR/barcodes locally on your device. Camera frames are processed in real time in memory and never transmitted over the network.</td>
+          </tr>
+          <tr>
+            <td><span class="code-tag">INTERNET</span> &amp; <span class="code-tag">ACCESS_NETWORK_STATE</span></td>
+            <td>Used for optional GitHub Releases update checks (in direct/GitHub builds) and sending anonymous crash &amp; stability diagnostics via Firebase.</td>
+          </tr>
+          <tr>
+            <td>Android Photo Picker &amp; SAF</td>
+            <td>Zero-permission system pickers allow you to select specific photos, PDFs, or an optional local Inbox export folder without granting access to the rest of your device storage.</td>
+          </tr>
+          <tr>
+            <td><span class="code-tag">REQUEST_INSTALL_PACKAGES</span> <em>(GitHub builds only)</em></td>
+            <td>Used only if you manually tap "Install Update" for self-hosted GitHub APK releases. Not used to install anything automatically.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Third-Party Services &amp; Diagnostics</h2>
+      <p>To keep KrizScan stable across hundreds of Android devices and camera hardware configurations, the app integrates the following trusted Google Android libraries:</p>
+      <ul>
+        <li>
+          <strong>Firebase Crashlytics (Google LLC):</strong> Collects anonymous crash stack traces, device model, Android OS version, app version, and basic memory/orientation state when an unexpected error occurs. Crash reports never contain scanned images, PDFs, filenames, or OCR text.
+        </li>
+        <li>
+          <strong>Firebase Analytics (Google LLC):</strong> Collects basic, non-personally-identifiable app health and screen/feature usage counts (such as app launch and scan completion events) to help prioritize performance improvements. We do not use advertising IDs, ad networks, or cross-app tracking.
+        </li>
+        <li>
+          <strong>Google ML Kit (On-Device Text &amp; Barcode Recognition):</strong> Runs locally on your Android device to extract text and decode QR codes without uploading your images to any cloud server.
+        </li>
+        <li>
+          <strong>OpenCV Android SDK:</strong> Runs 100% locally on-device for edge detection, perspective warping, and document filter enhancement.
+        </li>
+      </ul>
+      <p>
+        For details on how Google handles Firebase diagnostic data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security Documentation</a>.
+      </p>
+
+      <h2>4. Data Retention, Security &amp; Deletion</h2>
+      <p>
+        Because KrizScan does not operate user accounts or remote document servers, you have immediate and complete control over your data:
+      </p>
+      <ul>
+        <li><strong>Deleting Individual Scans:</strong> Delete any document or folder directly inside KrizScan at any time.</li>
+        <li><strong>Deleting All App Data:</strong> Clearing KrizScan's storage in Android Settings or uninstalling the app permanently removes all internal app documents, saved signatures, thumbnails, and local OCR search indexes.</li>
+        <li><strong>Exported Files:</strong> PDFs and JPGs you explicitly save to your device's Downloads, Documents, or chosen Inbox folder remain under your control in your device's file manager.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        KrizScan does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). Because the app requires no account and stores documents solely on-device, no personal document data is collected from users of any age.
+      </p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect new app features, platform requirements, or legal updates. Any changes will be posted on this page with an updated effective date at the top.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions, privacy requests, or feedback regarding KrizScan, please reach out:</p>
+      <div class="contact-box">
+        <p style="margin-bottom:6px;"><strong>Developer:</strong> KrizTech (@altkriz)</p>
+        <p style="margin-bottom:6px;"><strong>Email:</strong> <a href="mailto:k.raza1932000@gmail.com">k.raza1932000@gmail.com</a></p>
+        <p style="margin-bottom:0;"><strong>GitHub Repository &amp; Issues:</strong> <a href="https://github.com/altkriz/KrizScan/issues" target="_blank" rel="noopener noreferrer">https://github.com/altkriz/KrizScan/issues</a></p>
+      </div>
+    </article>
+
+    <p class="footer-note">
+      &copy; 2026 KrizScan &bull; <a href="index.html">App Landing Page</a> &bull; <a href="https://github.com/altkriz/KrizScan" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </p>
+  </main>
+
+</body>
+</html>
